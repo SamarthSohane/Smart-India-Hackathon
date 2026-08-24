@@ -1,0 +1,502 @@
+[
+  {
+    "cve_id": "CVE-2023-4966",
+    "title": "Citrix NetScaler ADC Information Disclosure (Citrix Bleed)",
+    "description": "Sensitive information disclosure vulnerability in NetScaler ADC and Gateway allowing session hijacking.",
+    "cvss_score": 9.4,
+    "epss_score": 0.94,
+    "kev_status": true,
+    "remediation_time_hours": 2.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-34362",
+    "title": "MOVEit Transfer SQL Injection Vulnerability",
+    "description": "SQL injection vulnerability in MOVEit Transfer web application leading to unauthenticated remote code execution.",
+    "cvss_score": 9.8,
+    "epss_score": 0.97,
+    "kev_status": true,
+    "remediation_time_hours": 3.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-21413",
+    "title": "Microsoft Outlook Remote Code Execution (MonikerLink)",
+    "description": "Improper handling of # schemes in MonikerLink allows NTLM credential leaking or remote code execution.",
+    "cvss_score": 9.8,
+    "epss_score": 0.88,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-38606",
+    "title": "Apple WebKit Buffer Overflow Vulnerability",
+    "description": "Processing maliciously crafted web content may lead to arbitrary kernel memory access and code execution.",
+    "cvss_score": 7.8,
+    "epss_score": 0.42,
+    "kev_status": false,
+    "remediation_time_hours": 4.0,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2024-3094",
+    "title": "XZ Utils Backdoor Supply Chain Compromise",
+    "description": "Malicious code injected into upstream tarballs of XZ Utils targeting liblzma for SSH authentication bypass.",
+    "cvss_score": 10.0,
+    "epss_score": 0.92,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-22515",
+    "title": "Atlassian Confluence Broken Access Control",
+    "description": "Privilege escalation vulnerability allowing unauthorized admin account creation on exposed Confluence instances.",
+    "cvss_score": 9.8,
+    "epss_score": 0.95,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-27997",
+    "title": "Fortinet FortiOS SSL-VPN Heap-Based Buffer Overflow",
+    "description": "Unauthenticated remote code execution via specifically crafted SSL-VPN web requests.",
+    "cvss_score": 9.8,
+    "epss_score": 0.96,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2022-42889",
+    "title": "Apache Commons Text Variable Interpolation (Text4Shell)",
+    "description": "Remote code execution when variable interpolation is applied on untrusted inputs in Commons Text.",
+    "cvss_score": 9.8,
+    "epss_score": 0.15,
+    "kev_status": false,
+    "remediation_time_hours": 5.0,
+    "asset_criticality": "Low"
+  },
+  {
+    "cve_id": "CVE-2024-21626",
+    "title": "runc Leaky File Descriptor Container Escape",
+    "description": "File descriptor leak vulnerability allowing host filesystem modification and escape from within container.",
+    "cvss_score": 8.6,
+    "epss_score": 0.65,
+    "kev_status": false,
+    "remediation_time_hours": 3.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-4863",
+    "title": "libwebp Heap Buffer Overflow",
+    "description": "Heap buffer overflow in WebP lossless decoding allowing remote code execution via crafted images.",
+    "cvss_score": 8.8,
+    "epss_score": 0.89,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2021-44228",
+    "title": "Apache Log4j2 JNDI Remote Code Execution (Log4Shell)",
+    "description": "JNDI lookup feature in Log4j allows unauthenticated attackers to execute arbitrary code via LDAP lookups.",
+    "cvss_score": 10.0,
+    "epss_score": 0.98,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-20198",
+    "title": "Cisco IOS XE Web UI Privilege Escalation",
+    "description": "Allows remote, unauthenticated attacker to create an account with privilege level 15 access.",
+    "cvss_score": 10.0,
+    "epss_score": 0.97,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-36884",
+    "title": "Microsoft Office and Windows HTML Remote Code Execution",
+    "description": "Unauthenticated attacker can conduct remote code execution by tricking victim into opening specially crafted document.",
+    "cvss_score": 8.8,
+    "epss_score": 0.82,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-46604",
+    "title": "Apache ActiveMQ OpenWire Remote Code Execution",
+    "description": "Unsafe class instantiation in the OpenWire protocol broker allows remote attackers to run arbitrary shell commands.",
+    "cvss_score": 9.8,
+    "epss_score": 0.93,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2024-1709",
+    "title": "ConnectWise ScreenConnect Authentication Bypass",
+    "description": "Improper authentication vulnerability in setup wizard allows attackers to create admin accounts remotely.",
+    "cvss_score": 10.0,
+    "epss_score": 0.96,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-29357",
+    "title": "Microsoft SharePoint Server Privilege Escalation",
+    "description": "Allows an unauthenticated attacker to gain administrator privileges via spoofed JWT authentication tokens.",
+    "cvss_score": 9.8,
+    "epss_score": 0.85,
+    "kev_status": true,
+    "remediation_time_hours": 3.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2022-26134",
+    "title": "Atlassian Confluence OGNL Injection Remote Code Execution",
+    "description": "Unauthenticated OGNL expression injection in HTTP request URIs allows arbitrary code execution.",
+    "cvss_score": 9.8,
+    "epss_score": 0.97,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2024-27198",
+    "title": "JetBrains TeamCity Authentication Bypass",
+    "description": "Authentication bypass in web server allowing unauthenticated admin account creation and RCE.",
+    "cvss_score": 9.8,
+    "epss_score": 0.91,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-2868",
+    "title": "Barracuda Email Security Gateway Command Injection",
+    "description": "Improper input sanitization in tar processing allows remote command injection through email attachments.",
+    "cvss_score": 9.8,
+    "epss_score": 0.94,
+    "kev_status": true,
+    "remediation_time_hours": 3.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-23897",
+    "title": "Jenkins CLI Arbitrary File Read Vulnerability",
+    "description": "args4j parser vulnerability allows unauthenticated attackers to read arbitrary files from Jenkins controller.",
+    "cvss_score": 9.8,
+    "epss_score": 0.89,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-3519",
+    "title": "Citrix ADC and Gateway Remote Code Execution",
+    "description": "Unauthenticated remote code execution on appliances configured as Gateway or AAA virtual server.",
+    "cvss_score": 9.8,
+    "epss_score": 0.96,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2022-30190",
+    "title": "Microsoft Support Diagnostic Tool (MSDT) Vulnerability (Follina)",
+    "description": "Remote code execution when MSDT is invoked using URL protocol from a calling application such as Word.",
+    "cvss_score": 7.8,
+    "epss_score": 0.87,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2024-21762",
+    "title": "Fortinet FortiOS Out-of-Bounds Write SSL-VPN",
+    "description": "Allows remote unauthenticated attacker to execute arbitrary code via specifically crafted HTTP requests.",
+    "cvss_score": 9.8,
+    "epss_score": 0.95,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-38545",
+    "title": "cURL SOCKS5 Heap Buffer Overflow",
+    "description": "Heap buffer overflow in SOCKS5 proxy handshake when hostname exceeds 255 bytes.",
+    "cvss_score": 9.8,
+    "epss_score": 0.22,
+    "kev_status": false,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2023-44487",
+    "title": "HTTP/2 Rapid Reset Denial of Service",
+    "description": "DDoS attack vector abusing stream cancellation requests in HTTP/2 protocol.",
+    "cvss_score": 7.5,
+    "epss_score": 0.81,
+    "kev_status": true,
+    "remediation_time_hours": 2.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-24489",
+    "title": "Citrix Workspace App Client Cryptographic Bug",
+    "description": "Improper certificate validation allows potential man-in-the-middle decryption of traffic.",
+    "cvss_score": 7.5,
+    "epss_score": 0.12,
+    "kev_status": false,
+    "remediation_time_hours": 3.0,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2024-3400",
+    "title": "Palo Alto Networks PAN-OS Command Injection",
+    "description": "Command injection in GlobalProtect gateway allows unauthenticated remote code execution with root privileges.",
+    "cvss_score": 10.0,
+    "epss_score": 0.98,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-20887",
+    "title": "VMware Aria Operations for Networks Command Injection",
+    "description": "Unauthenticated remote command injection in network monitoring infrastructure.",
+    "cvss_score": 9.8,
+    "epss_score": 0.93,
+    "kev_status": true,
+    "remediation_time_hours": 2.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2022-41082",
+    "title": "Microsoft Exchange Server Remote Code Execution (NotProxyShell)",
+    "description": "PowerShell remoting vulnerability allowing authenticated RCE in Exchange servers.",
+    "cvss_score": 8.8,
+    "epss_score": 0.92,
+    "kev_status": true,
+    "remediation_time_hours": 4.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-28252",
+    "title": "Windows Common Log File System (CLFS) Driver Privilege Escalation",
+    "description": "Local privilege escalation vulnerability allowing attackers to execute code as SYSTEM.",
+    "cvss_score": 7.8,
+    "epss_score": 0.86,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-38035",
+    "title": "Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass",
+    "description": "Apache HTTPD configuration flaw allows remote access to administrative internal API endpoints.",
+    "cvss_score": 9.8,
+    "epss_score": 0.94,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-20353",
+    "title": "Cisco Adaptive Security Appliance (ASA) Denial of Service",
+    "description": "Resource exhaustion in web server components causing appliance crash and network disruption.",
+    "cvss_score": 8.6,
+    "epss_score": 0.45,
+    "kev_status": false,
+    "remediation_time_hours": 3.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-22527",
+    "title": "Atlassian Confluence Server SSTI Remote Code Execution",
+    "description": "Server-side template injection (SSTI) in legacy endpoints leading to arbitrary code execution.",
+    "cvss_score": 10.0,
+    "epss_score": 0.97,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-32315",
+    "title": "Openfire Administrative Console Authentication Bypass",
+    "description": "Path traversal in administrative console allows unauthenticated attackers to upload malicious plugins.",
+    "cvss_score": 9.8,
+    "epss_score": 0.91,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2024-21887",
+    "title": "Ivanti Connect Secure Command Injection",
+    "description": "Command injection in web components allows authenticated administrator to execute arbitrary commands.",
+    "cvss_score": 9.1,
+    "epss_score": 0.95,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2022-22965",
+    "title": "Spring Framework Data Binding Remote Code Execution (Spring4Shell)",
+    "description": "Class loader manipulation via parameter data binding in Spring applications on Tomcat.",
+    "cvss_score": 9.8,
+    "epss_score": 0.79,
+    "kev_status": true,
+    "remediation_time_hours": 6.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-32434",
+    "title": "Apple Kernel Memory Corruption Vulnerability",
+    "description": "Integer overflow leading to kernel memory corruption and arbitrary code execution.",
+    "cvss_score": 7.8,
+    "epss_score": 0.62,
+    "kev_status": true,
+    "remediation_time_hours": 2.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2024-28986",
+    "title": "SolarWinds Web Help Desk Java Deserialization RCE",
+    "description": "Java deserialization of untrusted data allowing unauthenticated RCE on server instances.",
+    "cvss_score": 9.8,
+    "epss_score": 0.88,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-36563",
+    "title": "Microsoft WordPad Information Disclosure Vulnerability",
+    "description": "Improper input validation in WordPad allowing NTLM credential hash interception.",
+    "cvss_score": 6.5,
+    "epss_score": 0.48,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "Low"
+  },
+  {
+    "cve_id": "CVE-2024-38856",
+    "title": "Apache OFBiz Unauthenticated Remote Code Execution",
+    "description": "Incorrect authorization checks in ControlServlet allowing unauthenticated remote code execution.",
+    "cvss_score": 9.8,
+    "epss_score": 0.84,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2023-27350",
+    "title": "PaperCut MF/NG Authentication Bypass",
+    "description": "Authentication bypass in setup pages allowing remote code execution as SYSTEM on print management servers.",
+    "cvss_score": 9.8,
+    "epss_score": 0.96,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-4577",
+    "title": "PHP CGI Argument Injection Remote Code Execution",
+    "description": "Best-fit mapping behavior in Windows character conversions allows remote code execution in PHP-CGI.",
+    "cvss_score": 9.8,
+    "epss_score": 0.94,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2023-35078",
+    "title": "Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass",
+    "description": "Unauthorized access to PII and registration of administrative accounts without credentials.",
+    "cvss_score": 9.8,
+    "epss_score": 0.95,
+    "kev_status": true,
+    "remediation_time_hours": 1.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-42793",
+    "title": "JetBrains TeamCity Authentication Bypass in RPC",
+    "description": "Authentication bypass in TeamCity server allowing remote code execution on build server.",
+    "cvss_score": 9.8,
+    "epss_score": 0.93,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2022-27518",
+    "title": "Citrix ADC and Gateway Unauthenticated Remote Code Execution",
+    "description": "Buffer overflow in SAML authentication allows unauthenticated remote attacker to execute arbitrary commands.",
+    "cvss_score": 9.8,
+    "epss_score": 0.95,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2023-36761",
+    "title": "Microsoft Word Information Disclosure Vulnerability",
+    "description": "NTLM hash theft through malicious RTF payload preview without user interaction.",
+    "cvss_score": 6.2,
+    "epss_score": 0.35,
+    "kev_status": true,
+    "remediation_time_hours": 1.0,
+    "asset_criticality": "Medium"
+  },
+  {
+    "cve_id": "CVE-2024-0012",
+    "title": "Palo Alto Networks PAN-OS Management Interface Authentication Bypass",
+    "description": "Authentication bypass in PAN-OS web interface allowing administrative privilege acquisition.",
+    "cvss_score": 9.3,
+    "epss_score": 0.91,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-38077",
+    "title": "Windows Remote Desktop Licensing Service Heap Overflow",
+    "description": "Unauthenticated remote code execution on domain controllers running Windows RDL service.",
+    "cvss_score": 9.8,
+    "epss_score": 0.89,
+    "kev_status": true,
+    "remediation_time_hours": 2.5,
+    "asset_criticality": "Critical"
+  },
+  {
+    "cve_id": "CVE-2024-6387",
+    "title": "OpenSSH Server Signal Handler Race Condition (regreSSHion)",
+    "description": "Signal handler race condition in sshd on glibc-based Linux systems allowing unauthenticated root RCE.",
+    "cvss_score": 8.1,
+    "epss_score": 0.28,
+    "kev_status": false,
+    "remediation_time_hours": 3.5,
+    "asset_criticality": "High"
+  },
+  {
+    "cve_id": "CVE-2024-37085",
+    "title": "VMware ESXi Active Directory Integration Authentication Bypass",
+    "description": "Allows attackers with AD admin permissions to gain full administrative access to hypervisors.",
+    "cvss_score": 6.8,
+    "epss_score": 0.54,
+    "kev_status": true,
+    "remediation_time_hours": 2.0,
+    "asset_criticality": "Critical"
+  }
+]

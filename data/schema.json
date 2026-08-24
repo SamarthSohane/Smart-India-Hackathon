@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VulnerabilitySchema",
+  "description": "Schema definition for Cyber-ROI Optimizer vulnerability records.",
+  "type": "object",
+  "required": [
+    "cve_id",
+    "cvss_score",
+    "epss_score",
+    "kev_status",
+    "remediation_time_hours"
+  ],
+  "properties": {
+    "cve_id": {
+      "type": "string",
+      "pattern": "^CVE-\\d{4}-\\d{4,}$",
+      "description": "Unique Common Vulnerabilities and Exposures (CVE) identifier."
+    },
+    "title": {
+      "type": "string",
+      "description": "Brief descriptive title of the vulnerability."
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the vulnerability mechanism and impact."
+    },
+    "cvss_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "description": "CVSS v3.1 base score from 0.0 to 10.0."
+    },
+    "epss_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Exploit Prediction Scoring System (EPSS) probability (0.0 to 1.0)."
+    },
+    "kev_status": {
+      "type": "boolean",
+      "description": "Flag indicating if the CVE is listed on CISA's Known Exploited Vulnerabilities catalog."
+    },
+    "remediation_time_hours": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "description": "Estimated engineering effort required to patch or mitigate in hours."
+    },
+    "asset_criticality": {
+      "type": "string",
+      "enum": ["Critical", "High", "Medium", "Low"],
+      "default": "Medium",
+      "description": "Business impact tier of the affected asset."
+    },
+    "risk_score": {
+      "type": "number",
+      "description": "Calculated composite risk score."
+    },
+    "roi": {
+      "type": "number",
+      "description": "Calculated risk reduction ROI per hour of remediation effort."
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Explainability reasoning describing prioritization factors."
+    }
+  }
+}
