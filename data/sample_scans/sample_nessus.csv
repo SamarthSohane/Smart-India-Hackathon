@@ -1,0 +1,9 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,Synopsis,Description,Solution
+156001,CVE-2021-44228,10.0,Critical,192.168.1.100,tcp,8080,Apache Log4j RCE (Log4Shell),Remote code execution in Log4j,The remote host is running Apache Log4j with JNDI lookup vulnerability,Upgrade Log4j to 2.17.1 or higher
+156002,CVE-2023-4966,9.4,Critical,gw-prod.corp.local,tcp,443,Citrix Bleed Session Hijacking,Information disclosure in NetScaler,Sensitive session tokens can be dumped by unauthenticated attackers,Apply vendor firmware patch CTX579459
+156003,CVE-2024-21413,9.8,High,desktop-042.corp.local,tcp,0,Microsoft Outlook MonikerLink RCE,NTLM credential disclosure,Previewing malicious email links leaks hashes or executes code,Deploy Microsoft KB5034763
+156004,CVE-2023-38606,7.8,Medium,ios-fleet-09.corp.local,tcp,0,Apple WebKit State Memory Bug,Kernel memory corruption,Processing web content causes memory corruption,Update iOS / macOS to latest release
+156005,CVE-2024-3094,10.0,Critical,linux-bastion.corp.local,tcp,22,XZ Utils liblzma Backdoor,SSH authentication bypass,Upstream tarball contained malicious backdoor targeting SSH,Downgrade or patch xz-utils to 5.6.1-2
+156006,CVE-2022-42889,9.8,Low,batch-worker-01.corp.local,tcp,0,Apache Commons Text Interpolation,Arbitrary variable interpolation,Text4Shell allows RCE when untrusted prefixes are evaluated,Upgrade commons-text to 1.10.0
+156007,CVE-2024-21626,8.6,High,k8s-node-worker-03,tcp,0,runc Leaky File Descriptor Container Escape,Host file descriptor leakage,Attackers escape container via open file descriptors,Update runc to 1.1.12
+156008,CVE-2023-4863,8.8,High,media-server-prod.corp.local,tcp,80,libwebp Heap Buffer Overflow,Lossless WebP heap overflow,Crafted WebP image causes remote code execution,Update libwebp to 1.3.2
